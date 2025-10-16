@@ -44,6 +44,6 @@ def delete_todo(todo_id: int, db: Session = Depends(get_db)):
         raise HTTPException(status_code=404, detail="Todo not found")
     # return deleted 
     return {
-        "message": "Todo deleted successfully ✅",
+        "message": "Todo deleted successfully by Aditya ✅",
         "todo_id": todo_id
     } 
